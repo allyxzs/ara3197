@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 3197 · Sunday Routine for the Week Ahead</title>
+<meta name="description" content="A calm Sunday checklist that sets up the week.">
+<style>:root{--bg:#2e1c08;--a1:#fbbf24;--a2:#34d399;--ink:#fffbeb;--paper:#47300f}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--a2)}header{padding:2rem 1rem 1rem;text-align:center;background:radial-gradient(60rem 20rem at 50% -5rem,var(--paper),transparent)}
+.icon{font-size:3rem}.kicker{letter-spacing:.18em;text-transform:uppercase;color:var(--a1);font-weight:700;font-size:.8rem}
+h1{margin:.2rem 0;font-size:clamp(1.6rem,5vw,2.6rem);overflow-wrap:break-word}.tag{color:var(--a1);font-weight:600}
+main{max-width:62rem;margin:0 auto;padding:1rem;display:grid;gap:1rem}
+section{background:var(--paper);border:1px solid color-mix(in srgb,var(--a1) 35%,transparent);border-radius:1rem;padding:1rem 1.2rem;min-width:0}
+button{background:var(--a1);color:#111;border:0;border-radius:.6rem;padding:.5rem .9rem;font-weight:700;cursor:pointer;margin:.2rem}
+button:hover{filter:brightness(1.1)}button.ghost{background:transparent;color:var(--a1);border:1px solid var(--a1)}
+input,textarea,select{width:100%;padding:.55rem;border-radius:.5rem;border:1px solid var(--a2);background:var(--bg);color:var(--ink);margin:.3rem 0}
+label{display:block;margin:.4rem 0}input[type=range],input[type=number],input[type=checkbox],input[type=radio],input[type=color]{width:auto}
+.langbar{display:flex;gap:.4rem;justify-content:center;flex-wrap:wrap}.langbar button[aria-pressed=true]{outline:3px solid var(--a2)}
+.big{font-size:1.35rem;font-weight:700}.mono{font-family:ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+.bar{display:block;height:1rem;background:var(--bg);border-radius:1rem;overflow:hidden;flex:1}.bar>span{display:block;height:100%;background:var(--a1)}
+.row{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}.row>*{min-width:0}
+.grid2{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr))}
+.card{border:1px solid color-mix(in srgb,var(--a2) 45%,transparent);border-radius:.8rem;padding:.7rem .9rem;margin:.5rem 0}
+.chip{display:inline-block;border:1px solid var(--a1);color:var(--a1);border-radius:2rem;padding:.05rem .6rem;margin:.15rem;font-size:.85rem}
+.ok{color:#4ade80}.warn{color:#fbbf24}.err{color:#f87171}
+ul.clean{list-style:none;padding:0}ul.clean li{padding:.35rem 0;border-top:1px dashed color-mix(in srgb,var(--a1) 40%,transparent)}
+table{border-collapse:collapse;max-width:100%}td,th{padding:.3rem .6rem;border:1px solid var(--a2);overflow-wrap:anywhere}
+.diff-add{background:rgba(74,222,128,.18)}.diff-del{background:rgba(248,113,113,.18)}
+footer{text-align:center;padding:1.5rem 1rem;opacity:.9}
+body[data-layout=scroll] main{max-width:44rem}body[data-layout=dashboard] main{grid-template-columns:repeat(auto-fit,minmax(min(20rem,100%),1fr))}
+body[data-layout=casefile] section{border-left:.5rem solid var(--a1);border-radius:.3rem}
+body[data-layout=timeline] section{border-radius:0 1.5rem 0 1.5rem}
+body[data-layout=steps] section{border-top:.5rem solid var(--a2)}
+</style>
+</head>
+<body data-layout="timeline">
+<header>
+<div class="icon" aria-hidden="true">📅 🌅</div>
+<p class="kicker">ARA 3197 · 31xx · <span id="groupName"></span></p>
+<h1 id="agentName"></h1>
+<p class="tag" id="tagline"></p>
+<nav class="langbar" aria-label="Language">
+<button data-lang="en">English</button><button data-lang="pt">Português</button><button data-lang="es">Español</button>
+</nav>
+</header>
+<main>
+<section aria-labelledby="toolTitle"><h2 id="toolTitle"></h2><p id="toolDesc"></p><div id="tool" data-tool="ara3197"></div></section>
+<section aria-labelledby="tipsTitle"><h2 id="tipsTitle"></h2><ul class="clean" id="tips"></ul></section>
+<section aria-labelledby="notesTitle"><h2 id="notesTitle"></h2><textarea id="notes" rows="4"></textarea><p id="saved" aria-live="polite"></p></section>
+</main>
+<footer><p id="privacy"></p><p><a id="hubLink" href="https://github.com/allyxzs/ara3199"></a></p></footer>
+<script id="agent-data" type="application/json">{"repo": "ara3197", "num": 3197, "ui": {"en": {"tool": "Tool", "tips": "Field tips", "notes": "My notes", "notesPh": "Write notes — saved only in this browser…", "saved": "Saved locally", "language": "Language", "privacy": "Local-first: your data, notes and language preference live only in this browser (localStorage). No account, no tracking, nothing is sent anywhere.", "hub": "Family hub"}, "pt": {"tool": "Ferramenta", "tips": "Dicas de campo", "notes": "Minhas notas", "notesPh": "Escreva notas — salvas só neste navegador…", "saved": "Salvo localmente", "language": "Idioma", "privacy": "Local-first: seus dados, notas e preferência de idioma vivem só neste navegador (localStorage). Sem conta, sem rastreamento, nada é enviado a lugar algum.", "hub": "Hub da família"}, "es": {"tool": "Herramienta", "tips": "Consejos de campo", "notes": "Mis notas", "notesPh": "Escribe notas — guardadas solo en este navegador…", "saved": "Guardado localmente", "language": "Idioma", "privacy": "Local-first: tus datos, notas y preferencia de idioma viven solo en este navegador (localStorage). Sin cuenta, sin rastreo, nada se envía a ningún sitio.", "hub": "Centro de la familia"}}, "name": {"en": "Sunday Routine for the Week Ahead", "pt": "Rotina de Domingo para a Semana", "es": "Rutina de Domingo para la Semana"}, "tagline": {"en": "A calm Sunday checklist that sets up the week.", "pt": "Um checklist calmo de domingo que prepara a semana.", "es": "Una lista tranquila de domingo que prepara la semana."}, "group": {"en": "Daily Routines", "pt": "Rotinas diárias", "es": "Rutinas diarias"}, "tips": {"en": ["Plan the morning in blocks, with air between them.", "Close the day with three priorities, not thirty.", "Sunday planning makes Monday quieter."], "pt": ["Planeje a manhã em blocos, com respiro entre eles.", "Feche o dia com três prioridades, não trinta.", "Planejar no domingo deixa a segunda mais tranquila."], "es": ["Planifica la mañana en bloques, con aire entre ellos.", "Cierra el día con tres prioridades, no treinta.", "Planificar el domingo hace el lunes más tranquilo."]}, "toolTitle": {"en": "Sunday Routine for the Week", "pt": "Rotina de domingo para a semana", "es": "Rutina de domingo para la semana"}, "toolDesc": {"en": "A Sunday checklist by life area with weekly intentions, progress and a simple completion history.", "pt": "Checklist de domingo por áreas da vida com intenções da semana, progresso e histórico simples.", "es": "Lista de domingo por áreas de la vida con intenciones de la semana, progreso e historial simple."}, "toolJs": "\nconst STR={\nen:{areas:[\"Home\",\"Food\",\"Schedule\",\"Money\",\"Rest\"],defaults:[[\"Tidy main surfaces\",\"Take out trash and recycling\",\"Lay out Monday clothes\"],[\"Plan 3-4 meals\",\"Make the shopping list\",\"Prep one base food\"],[\"Review the week calendar\",\"Note deadlines and appointments\",\"Block focus time\"],[\"Check account balance\",\"Review upcoming bills\",\"Set a weekly spending note\"],[\"No-work block\",\"Walk or stretch\",\"Early lights-out time\"]],addItem:\"Add item\",addPh:\"New item...\",remove:\"Remove\",progress:\"Progress\",intentions:\"Intentions for the week\",intentionsPh:\"How do you want this week to feel? What matters most?\",restart:\"Restart for next Sunday\",restarted:\"Checklist reset. Completion saved to history.\",history:\"Completion history\",noHistory:\"No completed Sundays recorded yet.\",doneOf:\"done\"},\npt:{areas:[\"Casa\",\"Comida\",\"Agenda\",\"Dinheiro\",\"Descanso\"],defaults:[[\"Arrumar superfícies principais\",\"Tirar lixo e reciclagem\",\"Separar roupa de segunda\"],[\"Planejar 3-4 refeições\",\"Fazer lista de compras\",\"Preparar uma comida base\"],[\"Revisar agenda da semana\",\"Anotar prazos e compromissos\",\"Reservar tempo de foco\"],[\"Conferir saldo da conta\",\"Revisar contas que vencem\",\"Anotar teto de gastos da semana\"],[\"Bloco sem trabalho\",\"Caminhada ou alongamento\",\"Horário de dormir cedo\"]],addItem:\"Adicionar item\",addPh:\"Novo item...\",remove:\"Remover\",progress:\"Progresso\",intentions:\"Intenções da semana\",intentionsPh:\"Como você quer que esta semana seja? O que importa mais?\",restart:\"Reiniciar para o próximo domingo\",restarted:\"Checklist reiniciado. Conclusão salva no histórico.\",history:\"Histórico de conclusão\",noHistory:\"Nenhum domingo concluído registrado ainda.\",doneOf:\"feitos\"},\nes:{areas:[\"Casa\",\"Comida\",\"Agenda\",\"Dinero\",\"Descanso\"],defaults:[[\"Ordenar superficies principales\",\"Sacar basura y reciclaje\",\"Preparar ropa del lunes\"],[\"Planificar 3-4 comidas\",\"Hacer la lista de compras\",\"Preparar una comida base\"],[\"Revisar la agenda de la semana\",\"Anotar plazos y compromisos\",\"Reservar tiempo de enfoque\"],[\"Revisar saldo de la cuenta\",\"Revisar cuentas por vencer\",\"Anotar límite de gasto semanal\"],[\"Bloque sin trabajo\",\"Caminata o estiramiento\",\"Hora de dormir temprano\"]],addItem:\"Agregar ítem\",addPh:\"Nuevo ítem...\",remove:\"Eliminar\",progress:\"Progreso\",intentions:\"Intenciones de la semana\",intentionsPh:\"¿Cómo quiere que sea esta semana? ¿Qué importa más?\",restart:\"Reiniciar para el próximo domingo\",restarted:\"Lista reiniciada. Finalización guardada en el historial.\",history:\"Historial de finalización\",noHistory:\"Aún no hay domingos completados registrados.\",doneOf:\"hechos\"}};\nconst s=STR[lang]||STR.en;\nconst esc=x=>String(x).replace(/[&<>\"']/g,c=>({\"&\":\"&amp;\",\"<\":\"&lt;\",\">\":\"&gt;\",'\"':\"&quot;\",\"'\":\"&#39;\"}[c]));\nfunction defaultItems(){return s.defaults.slice(0,5).map(list=>list.map(t=>({text:t,done:false})));}\nlet state=null;\ntry{const v=JSON.parse(localStorage.getItem(NS+\"state\")||\"null\");if(v&&Array.isArray(v.items))state=v;}catch(e){}\nif(!state)state={items:defaultItems(),intentions:\"\",history:[]};\nif(!Array.isArray(state.history))state.history=[];\nwhile(state.items.length<5)state.items.push([]);\nel.innerHTML='<p class=\"mono\" id=\"progressText\"><\/p><div class=\"bar\"><span id=\"barFill\" style=\"display:block;height:100%\"><\/span><\/div>'\n+'<div id=\"areas\"><\/div>'\n+'<label>'+esc(s.intentions)+'<br><textarea id=\"intentions\" rows=\"3\" style=\"width:100%\" placeholder=\"'+esc(s.intentionsPh)+'\"><\/textarea><\/label>'\n+'<div class=\"row\"><button type=\"button\" id=\"restart\">'+esc(s.restart)+'<\/button><span id=\"msg\" aria-live=\"polite\"><\/span><\/div>'\n+'<h3>'+esc(s.history)+'<\/h3><div id=\"history\"><\/div>';\nconst $=id=>el.querySelector(\"#\"+id);\nfunction save(){try{localStorage.setItem(NS+\"state\",JSON.stringify(state));}catch(e){}}\nfunction render(){\n  let total=0,done=0;\n  $(\"areas\").innerHTML=s.areas.map((area,ai)=>{\n    const items=state.items[ai]||[];\n    total+=items.length;done+=items.filter(x=>x.done).length;\n    return'<div class=\"card\"><h3>'+esc(area)+\"<\/h3>\"\n      +items.map((it,ii)=>'<div class=\"row\"><label style=\"flex:1\"><input type=\"checkbox\" data-check=\"'+ai+\":\"+ii+'\"'+(it.done?\" checked\":\"\")+\"> <span\"+(it.done?' style=\"text-decoration:line-through\"':\"\")+\">\"+esc(it.text)+'<\/span><\/label><button type=\"button\" class=\"ghost\" data-del=\"'+ai+\":\"+ii+'\">'+esc(s.remove)+\"<\/button><\/div>\").join(\"\")\n      +'<div class=\"row\"><input id=\"new'+ai+'\" placeholder=\"'+esc(s.addPh)+'\" aria-label=\"'+esc(s.addItem+\" — \"+area)+'\" style=\"flex:1\"><button type=\"button\" data-add=\"'+ai+'\">'+esc(s.addItem)+\"<\/button><\/div><\/div>\";\n  }).join(\"\");\n  const pct=total?Math.round(100*done/total):0;\n  $(\"progressText\").textContent=s.progress+\": \"+done+\"/\"+total+\" \"+s.doneOf+\" (\"+pct+\"%)\";\n  $(\"barFill\").style.width=pct+\"%\";\n  el.querySelectorAll(\"[data-check]\").forEach(cb=>cb.addEventListener(\"change\",()=>{\n    const p=cb.getAttribute(\"data-check\").split(\":\");\n    state.items[parseInt(p[0],10)][parseInt(p[1],10)].done=cb.checked;save();render();\n  }));\n  el.querySelectorAll(\"[data-del]\").forEach(b=>b.addEventListener(\"click\",()=>{\n    const p=b.getAttribute(\"data-del\").split(\":\");\n    state.items[parseInt(p[0],10)].splice(parseInt(p[1],10),1);save();render();\n  }));\n  el.querySelectorAll(\"[data-add]\").forEach(b=>b.addEventListener(\"click\",()=>{\n    const ai=parseInt(b.getAttribute(\"data-add\"),10);\n    const inp=$(\"new\"+ai),v=inp.value.trim();if(!v)return;\n    state.items[ai].push({text:v,done:false});save();render();\n  }));\n  $(\"history\").innerHTML=state.history.length?'<ul class=\"clean\">'+state.history.slice().reverse().map(h=>\"<li><span class='mono'>\"+esc(h.date)+\"<\/span> — \"+h.done+\"/\"+h.total+\" (\"+h.pct+\"%)\"+(h.intentions?\" · \"+esc(h.intentions):\"\")+\"<\/li>\").join(\"\")+\"<\/ul>\":\"<p>\"+esc(s.noHistory)+\"<\/p>\";\n}\n$(\"intentions\").value=state.intentions||\"\";\n$(\"intentions\").addEventListener(\"input\",e=>{state.intentions=e.target.value;save();});\n$(\"restart\").addEventListener(\"click\",()=>{\n  let total=0,done=0;\n  state.items.forEach(list=>{total+=list.length;done+=list.filter(x=>x.done).length;});\n  const d=new Date();\n  const date=d.getFullYear()+\"-\"+String(d.getMonth()+1).padStart(2,\"0\")+\"-\"+String(d.getDate()).padStart(2,\"0\");\n  state.history.push({date:date,done:done,total:total,pct:total?Math.round(100*done/total):0,intentions:(state.intentions||\"\").trim()});\n  state.items.forEach(list=>list.forEach(x=>{x.done=false;}));\n  state.intentions=\"\";$(\"intentions\").value=\"\";\n  save();render();\n  $(\"msg\").textContent=s.restarted;\n});\nrender();\n"}</script>
+<script>
+const DATA=JSON.parse(document.getElementById("agent-data").textContent);
+const NS=DATA.repo+":";
+let lang=localStorage.getItem(NS+"lang")||"en"; if(!DATA.ui[lang])lang="en";
+const $=s=>document.querySelector(s);
+function render(){
+ const t=DATA.ui[lang];document.documentElement.lang={en:"en",pt:"pt-BR",es:"es"}[lang];
+ document.title=`ARA ${DATA.num} · ${DATA.name[lang]}`;
+ $("#agentName").textContent=DATA.name[lang];
+ $("#groupName").textContent=DATA.group[lang];
+ $("#tagline").textContent=DATA.tagline[lang];
+ document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang?"true":"false"));
+ $("#toolTitle").textContent=t.tool+" · "+DATA.toolTitle[lang];$("#toolDesc").textContent=DATA.toolDesc[lang];
+ $("#tipsTitle").textContent=t.tips;
+ $("#tips").innerHTML=DATA.tips[lang].map(x=>`<li>${x}</li>`).join("");
+ $("#notesTitle").textContent=t.notes;$("#notes").placeholder=t.notesPh;$("#privacy").textContent=t.privacy;
+ $("#hubLink").textContent=t.hub+" · ARA 3199";
+ const el=$("#tool");el.innerHTML="";(new Function("el","t","lang","NS",DATA.toolJs))(el,t,lang,NS);
+}
+document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;localStorage.setItem(NS+"lang",lang);render();});
+const notes=$("#notes");notes.value=localStorage.getItem(NS+"notes")||"";
+notes.addEventListener("input",()=>{localStorage.setItem(NS+"notes",notes.value);$("#saved").textContent=DATA.ui[lang].saved+" ✓";});
+render();
+</script>
+</body>
+</html>
